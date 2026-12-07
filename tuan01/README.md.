@@ -1,7 +1,23 @@
-# FIT4003 - Lap trinh co ban
-Sinh vien: Le Ha Vy - MSSV: 2071040030 - Lop: KHMT 20 - 01
+#include <iostream>
+using namespace std;
 
-## Tuan 1 - Phan tich bai toan du doan sale (cau 2)
-- Tuan nay chua co ma nguon C++.
-- Bai nop (IPO, luu do, bang test) nop tren LMS:
-  2071040030_LeHaVy_T01.docx
+int main()
+{
+    // Du lieu cua de bai
+    double doanhThu = 8.6;          // tong doanh thu cong ty (trieu do)
+    const double TY_LE = 0.58;      // 58 phan tram
+    double eastCoast;               // doanh thu cua phong sale East Coast
+
+    if (doanhThu >= 0)
+    {
+        eastCoast = doanhThu * TY_LE;
+        cout << "Doanh thu cua cong ty: " << doanhThu << " trieu do" << endl;
+        cout << "Phong sale East Coast du doan: " << eastCoast << " trieu do" << endl;
+    }
+    else
+    {
+        cout << "Du lieu khong hop le" << endl;
+    }
+
+    return 0;
+}
